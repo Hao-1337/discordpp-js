@@ -1,5 +1,5 @@
 {
-  "name": "discord-social-rpc",
+  "name": "discordpp-js",
   "version": "1.2.0",
   "description": "Discord Social SDK client for Node.js (presence, invites, lobbies, relationships, messaging, OAuth2) with a discord-rpc compatible API.",
   "type": "module",
