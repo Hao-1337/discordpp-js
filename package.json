@@ -1,0 +1,64 @@
+{
+  "name": "discord-social-rpc",
+  "version": "1.2.0",
+  "description": "Discord Social SDK client for Node.js (presence, invites, lobbies, relationships, messaging, OAuth2) with a discord-rpc compatible API.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./oauth2": {
+      "types": "./dist/oauth2.d.ts",
+      "import": "./dist/oauth2.js",
+      "default": "./dist/oauth2.js"
+    }
+  },
+  "gypfile": false,
+  "files": [
+    "dist/",
+    "binding.gyp",
+    "src/",
+    "scripts/",
+    "prebuilds/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "npm run build:ts && npm run build:native",
+    "build:ts": "tsc -p tsconfig.json",
+    "build:native": "node scripts/build-native.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "rebuild": "node scripts/build-native.mjs",
+    "compdb": "node scripts/compile-commands.mjs",
+    "prepack": "npm run build:ts"
+  },
+  "keywords": [
+    "discord",
+    "rich-presence",
+    "rpc",
+    "discord-social-sdk",
+    "oauth2",
+    "napi"
+  ],
+  "author": "hao1337",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hao-1337/discordpp-js"
+  },
+  "dependencies": {
+    "node-addon-api": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "node-gyp": "^11.0.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

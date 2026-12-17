@@ -1,0 +1,8 @@
+node_modules
+build
+dist
+sdk
+prebuilds
+compile_commands.json
+.history
+.cache

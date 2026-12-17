@@ -1,0 +1,5 @@
+node_modules
+sdk
+compile_commands.json
+.history
+.cache
