@@ -2,8 +2,6 @@
 
 A Discord Social SDK client for Node.js built on the official **Discord Social SDK** (C++) via N-API.
 
-It exposes the core social surface used by games behind a typed TypeScript `Client`. A small legacy `discord-rpc` compatibility layer (`login`, `setActivity`, `clearActivity`, `isConnected`, `ready`) is available as `LegacyClient`, which is also exported as the default `RPC.Client`.
-
 Requires **Node.js 18+**
 
 ## Install
@@ -13,6 +11,12 @@ npm install discordpp-js
 ```
 
 ## Legacy rich-presence usage (`discord-rpc` style)
+
+It exposes the core social surface used by games behind a typed TypeScript `Client`. A small legacy `discord-rpc` compatibility layer (`login`, `setActivity`, `clearActivity`, `isConnected`, `ready`) is available as `LegacyClient`, which is also exported as the default `RPC.Client`.
+
+> [!NOTE]
+> Although designed to be backward compatible with 'discord-rpc', social SDKs behave slightly differently if you intend to change the activity type. For example, by sett the activity something else other than 'playing', the image tooltip now will show as description of the card. So, double-check if you want to do so.
+>
 
 ```js
 import RPC from 'discordpp-js';
